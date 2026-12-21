@@ -1,7 +1,7 @@
 {
   "name": "Shipping Method",
   "shortName": "Shipping",
-  "live": "https://humuhumu33.github.io/prism-qualify-shipping/",
+  "live": "https://trinityinvestor.github.io/prism-qualify-shipping/",
   "purpose": "Decides express or standard from weight and destination. Send weight or destination, separated by spaces; it answers express or standard, and invalid request for anything else.",
   "inputLabel": "Request: weight destination",
   "placeholder": "0 worldwide",
@@ -77,13 +77,13 @@
   "attestations": {
     "proof": {
       "id": "not recorded: the proof ran in the SDK image, not on the UOR MCP server",
-      "url": "https://github.com/humuhumu33/prism-qualify-shipping/actions/workflows/bootstrap.yml"
+      "url": "https://github.com/trinityinvestor/prism-qualify-shipping/actions/workflows/bootstrap.yml"
     },
     "build": {
       "id": "printed by prismpm verify in every pages run",
-      "url": "https://github.com/humuhumu33/prism-qualify-shipping/actions/workflows/pages.yml"
+      "url": "https://github.com/trinityinvestor/prism-qualify-shipping/actions/workflows/pages.yml"
     }
   },
-  "repository": "https://github.com/humuhumu33/prism-qualify-shipping",
-  "report": "https://github.com/humuhumu33/prism-qualify-shipping/blob/main/TEMPLATE-VERIFICATION.md"
+  "repository": "https://github.com/trinityinvestor/prism-qualify-shipping",
+  "report": "https://github.com/trinityinvestor/prism-qualify-shipping/blob/main/TEMPLATE-VERIFICATION.md"
 }

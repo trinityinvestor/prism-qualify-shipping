@@ -696,7 +696,7 @@ through `holo_cache_refuses_every_unbound_holo`:
 | a manifest for another kappa, or with no holo layer | refused |
 | blob bytes that differ from the manifest digest | refused |
 
-Measured on `humuhumu33/prism-must-i-file`, the first app built this way:
+Measured on `trinityinvestor/prism-must-i-file`, the first app built this way:
 
 | Run | Holo step | Whole run |
 | --- | --- | --- |
